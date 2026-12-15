@@ -363,7 +363,7 @@ class Attributable extends Extension
     {
         // Replace backslashes and other reserved characters with underscores
         $className = str_replace(['\\', '{', '}', '(', ')', '/', '@', ':'], '_', $this->owner->getClassName());
-        return $className . '_' . $fieldNameKey;
+        return $className . '_' . $this->owner->ID . '_' . $fieldNameKey;
     }
 
     /**
