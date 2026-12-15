@@ -228,10 +228,7 @@ class Attribution extends DataObject implements Flushable
         self::get_cache()->clear();
         self::build_cache();
 
-        // Also clear the field source and CMS fields caches
-        $fieldSourceCache = Injector::inst()->get(CacheInterface::class . '.AttributeFieldSourceCache');
-        $fieldSourceCache->clear();
-
+        // Also clear the CMS fields caches
         $cmsFieldsCache = Injector::inst()->get(CacheInterface::class . '.AttributableCMSFieldsCache');
         $cmsFieldsCache->clear();
 
